@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Sentiment Analyzer</title>
+    <style>
+        body {
+            width: 400px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            font-size: 18px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff0000;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #cc0000;
+        }
+        #results {
+            margin-top: 15px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .sentiment-item {
+            background: white;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 4px;
+            border-left: 4px solid #ccc;
+        }
+        .sentiment-item.positive {
+            border-left-color: #4caf50;
+            background-color: #f1f8f4;
+        }
+        .sentiment-item.negative {
+            border-left-color: #f44336;
+            background-color: #fdf5f5;
+        }
+        .sentiment-item.neutral {
+            border-left-color: #2196f3;
+            background-color: #f3f8fd;
+        }
+        .comment-text {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        .sentiment-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: bold;
+            color: white;
+        }
+        .sentiment-badge.positive {
+            background-color: #4caf50;
+        }
+        .sentiment-badge.negative {
+            background-color: #f44336;
+        }
+        .sentiment-badge.neutral {
+            background-color: #2196f3;
+        }
+        #loading {
+            display: none;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>YouTube Sentiment Analyzer</h1>
+    <button id="analyzeBtn">Analyze Comments</button>
+    <div id="loading">Loading...</div>
+    <div id="results"></div>
+    <script src="popup.js"></script>
+</body>
+</html>
